@@ -14,7 +14,7 @@
 /coverage
 
 # environment
-.env
+!.env.example
 
 # next.js
 /.next/
@@ -26,6 +26,7 @@
 # misc
 .DS_Store
 *.pem
+*.key
 
 # debug
 npm-debug.log*
@@ -42,3 +43,4 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /.history
+config.bat
